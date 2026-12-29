@@ -1,20 +1,38 @@
-# Macro Atlas
+# <img src="assets/readme/icon.svg" width="36" alt="Macro Atlas icon"> Macro Atlas
 
-A local React workspace for organizing VBA and VBScript snippets into reusable processes.
+Organize VBA and VBScript snippets by process and field. Select a saved macro to copy its code to the clipboard.
 
-## Start locally
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/hero.svg">
+  <img src="assets/readme/hero.gif" width="100%" alt="A saved Greeting snippet is copied to the clipboard.">
+</picture>
 
-Use Node.js 22.12+ and npm. From this directory run
+## From a greeting to a reusable step
+
+1. Create a macro called **Greeting** and save this line.
+
+   ~~~vb
+   MsgBox "Hello"
+   ~~~
+
+2. Create a process named **Demo**. Add a field and assign **Greeting** to it.
+3. Use the play action, then paste into a text editor to inspect the snippet.
+
+**The play action copies text.** The browser never executes a macro.
+
+## Start the workspace
+
+Use Node.js 22.12+ and npm. Run the following from the project directory, then open the local URL printed by Vite.
 
 ~~~sh
 npm install
 npm run dev
 ~~~
 
-Open the local URL shown by Vite. Use **npm run build** to produce a static site in dist.
+For static hosting, run `npm run build` and serve `dist/` over HTTPS. Clipboard access requires localhost or HTTPS.
 
-## Try a workflow
+## Where snippets live
 
-Create a macro called **Greeting** with the line `MsgBox "Hello"`. Save it, create a process called **Demo** and assign the macro to a field. The play action copies text to your clipboard. The browser does not execute scripts.
+This React app stores macros and process definitions in browser local storage for the current origin. A different port or browser has its own library. Clearing site data removes the saved work. Keep backups and exclude credentials and private code.
 
-Snippets and process definitions live in this browser's local storage for the current origin. Clearing site data removes them. Keep separate backups and avoid storing credentials or private code. Clipboard access requires localhost or HTTPS.
+[Static banner](assets/readme/hero.svg)

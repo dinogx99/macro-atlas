@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<title>Macro Atlas · A Greeting snippet is assigned to a process field and copied to the clipboard.</title>
+<rect x="0" y="0" width="1200" height="340" rx="0" fill="#161C29"/>
+<g transform="translate(45 71)"><rect x="0" y="0" width="80" height="80" rx="18" fill="#AFA1FE"/><path d="M27 24L12 40L27 56M53 24L68 40L53 56M46 16L34 64" stroke="#161C29" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><text x="147" y="135" text-anchor="start" fill="#F1F5FC" font-family="Arial, sans-serif" font-size="65" font-weight="700">Macro Atlas</text>
+<text x="45" y="199" text-anchor="start" fill="#B8C9DD" font-family="Arial, sans-serif" font-size="31" font-weight="400">A library for reusable macros</text>
+<rect x="618" y="47" width="536" height="247" rx="14" fill="#253147"/><text x="658" y="99" text-anchor="start" fill="#7BE1C1" font-family="Consolas, sans-serif" font-size="28" font-weight="600">Greeting.vbs</text><text x="657" y="160" text-anchor="start" fill="#F1F5FC" font-family="Consolas, sans-serif" font-size="37" font-weight="600">MsgBox &quot;Hello&quot;</text>
+<g id="step1"><path d="M660 187H963" stroke="#AFA1FE" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="step2"><rect x="656" y="212" width="461" height="56" rx="7" fill="#7BE1C1"/><text x="677" y="249" text-anchor="start" fill="#161C29" font-family="Consolas, sans-serif" font-size="28" font-weight="600">Copied to clipboard</text></g>
+</svg>
